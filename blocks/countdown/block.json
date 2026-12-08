@@ -1,0 +1,55 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "candela-parohiei-schedule/countdown",
+	"version": "1.0.0",
+	"title": "Feast countdown",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "How many days are left until the next feast, Pascha or the patron feast (Orthodox calendar, computed on the server).",
+	"keywords": [
+		"feast",
+		"praznic",
+		"pascha",
+		"countdown",
+		"paste"
+	],
+	"textdomain": "candela-parohiei-schedule",
+	"attributes": {
+		"target": {
+			"type": "string",
+			"enum": [
+				"feast",
+				"great",
+				"pascha",
+				"patron"
+			],
+			"default": "feast"
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"color": {
+			"background": true,
+			"text": true
+		},
+		"typography": {
+			"fontSize": true
+		},
+		"spacing": {
+			"padding": true,
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "candela-parohiei-schedule-public",
+	"render": "file:./render.php"
+}

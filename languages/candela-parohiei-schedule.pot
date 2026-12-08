@@ -1,0 +1,797 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Candela Parohiei - Orthodox Service Schedule 1.1.1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: candela-parohiei-schedule\n"
+
+#. Plugin Name of the plugin
+#: candela-parohiei-schedule.php includes/Admin.php:50 includes/Admin.php:51
+msgid "Candela Parohiei – Orthodox Service Schedule"
+msgstr ""
+
+#. Description of the plugin
+#: candela-parohiei-schedule.php
+msgid "Orthodox service schedule for a parish website: the usual week, fasts and feasts computed from the Paschalion, changes on a date, a month calendar, a printable list, a feast countdown and a «Today» card."
+msgstr ""
+
+#. Author of the plugin
+#: candela-parohiei-schedule.php
+msgid "Candela Parohiei"
+msgstr ""
+
+#. Author URI of the plugin
+#: candela-parohiei-schedule.php
+msgid "https://researchmind.org/site-parohie/"
+msgstr ""
+
+#: includes/Admin.php:79
+msgid "Monday"
+msgstr ""
+
+#: includes/Admin.php:80
+msgid "Tuesday"
+msgstr ""
+
+#: includes/Admin.php:81
+msgid "Wednesday"
+msgstr ""
+
+#: includes/Admin.php:82
+msgid "Thursday"
+msgstr ""
+
+#: includes/Admin.php:83
+msgid "Friday"
+msgstr ""
+
+#: includes/Admin.php:84
+msgid "Saturday"
+msgstr ""
+
+#: includes/Admin.php:85
+msgid "Sunday"
+msgstr ""
+
+#: includes/Admin.php:117 includes/Admin.php:161
+msgid "Day"
+msgstr ""
+
+#: includes/Admin.php:125 includes/Admin.php:383
+msgid "Time"
+msgstr ""
+
+#: includes/Admin.php:128
+msgid "Service or activity"
+msgstr ""
+
+#: includes/Admin.php:129
+msgid "e.g. Divine Liturgy"
+msgstr ""
+
+#: includes/Admin.php:131
+msgid "Kind"
+msgstr ""
+
+#: includes/Admin.php:133 includes/Admin.php:384
+msgid "Service"
+msgstr ""
+
+#: includes/Admin.php:134
+msgid "Activity (catechesis, choir)"
+msgstr ""
+
+#: includes/Admin.php:137 includes/Admin.php:385
+msgid "Place (optional)"
+msgstr ""
+
+#: includes/Admin.php:140
+msgid "Only in weeks of the month"
+msgstr ""
+
+#: includes/Admin.php:168
+msgid "Month"
+msgstr ""
+
+#: includes/Admin.php:201 includes/Admin.php:206
+msgid "This year it does not occur."
+msgstr ""
+
+#. translators: 1: start date, 2: end date.
+#, php-format
+#: includes/Admin.php:210
+msgid "Next: %1$s to %2$s."
+msgstr ""
+
+#: includes/Admin.php:240 includes/Admin.php:409
+msgid "Service schedule"
+msgstr ""
+
+#: includes/Admin.php:242
+msgid "Saved. The website shows the new schedule."
+msgstr ""
+
+#: includes/Admin.php:251
+msgid "1. The usual week"
+msgstr ""
+
+#: includes/Admin.php:252
+msgid "These services repeat every week by themselves. Empty the service name to remove a row."
+msgstr ""
+
+#: includes/Admin.php:257
+msgid "2. Feasts"
+msgstr ""
+
+#: includes/Admin.php:258
+msgid "Feasts falling on a weekday get a Divine Liturgy by themselves. The dates come from the church calendar and the Paschalion; you do not type them."
+msgstr ""
+
+#: includes/Admin.php:259
+msgid "Church calendar"
+msgstr ""
+
+#: includes/Admin.php:260
+msgid "New calendar (Revised Julian): the Nativity of the Lord on 25 December"
+msgstr ""
+
+#: includes/Admin.php:261
+msgid "Old calendar (Julian): the Nativity of the Lord on 7 January"
+msgstr ""
+
+#: includes/Admin.php:262
+msgid "Pascha and the feasts that depend on it are the same on both calendars. On the old calendar the fixed feasts and fasts fall 13 days later in the civil calendar; the website always shows civil dates."
+msgstr ""
+
+#: includes/Admin.php:265
+msgid "Divine Liturgy on weekday feasts at"
+msgstr ""
+
+#: includes/Admin.php:268
+msgid "Leave empty if not needed."
+msgstr ""
+
+#: includes/Admin.php:270
+msgid "Which feasts"
+msgstr ""
+
+#: includes/Admin.php:271
+msgid "Great feasts and great saints"
+msgstr ""
+
+#: includes/Admin.php:272
+msgid "Only the great feasts (red cross)"
+msgstr ""
+
+#: includes/Admin.php:275
+msgid "Patron feast of your church (optional)"
+msgstr ""
+
+#: includes/Admin.php:278
+msgid "Patron saint or feast"
+msgstr ""
+
+#: includes/Admin.php:279
+msgid "e.g. Saint Nicholas"
+msgstr ""
+
+#: includes/Admin.php:281
+msgid "The date as written in the church calendar (6 December for Saint Nicholas). On the old calendar it moves to the civil date by itself."
+msgstr ""
+
+#: includes/Admin.php:286
+msgid "3. Fasts and special periods"
+msgstr ""
+
+#: includes/Admin.php:287
+msgid "Tick the periods your church keeps. A period either adds services to the usual week (e.g. the Presanctified Liturgy in Great Lent) or replaces it (e.g. Holy Week). The Paschal periods move with Pascha by themselves."
+msgstr ""
+
+#: includes/Admin.php:306 includes/Admin.php:313 includes/Admin.php:328 includes/Admin.php:340
+msgid "replaces the usual week"
+msgstr ""
+
+#: includes/Admin.php:306 includes/Admin.php:328
+msgid "adds to the usual week"
+msgstr ""
+
+#: includes/Admin.php:306
+msgid "not used"
+msgstr ""
+
+#: includes/Admin.php:310
+msgid "Our church keeps this period"
+msgstr ""
+
+#: includes/Admin.php:311 includes/Admin.php:338
+msgid "This period"
+msgstr ""
+
+#: includes/Admin.php:312 includes/Admin.php:339
+msgid "adds services"
+msgstr ""
+
+#: includes/Admin.php:327 includes/Admin.php:466
+msgid "New period"
+msgstr ""
+
+#: includes/Admin.php:333
+msgid "Name"
+msgstr ""
+
+#: includes/Admin.php:336
+msgid "From"
+msgstr ""
+
+#: includes/Admin.php:337
+msgid "To"
+msgstr ""
+
+#: includes/Admin.php:342
+msgid "remove this period"
+msgstr ""
+
+#: includes/Admin.php:349
+msgid "Add another period with fixed dates (summer, parish feast days)"
+msgstr ""
+
+#: includes/Admin.php:350
+msgid "After saving, it appears above and you fill in its services."
+msgstr ""
+
+#: includes/Admin.php:356
+msgid "4. Changes on a date (extra or cancelled services)"
+msgstr ""
+
+#: includes/Admin.php:370
+msgid "usual service"
+msgstr ""
+
+#: includes/Admin.php:372
+msgid "cancelled"
+msgstr ""
+
+#: includes/Admin.php:373
+msgid "remove"
+msgstr ""
+
+#: includes/Admin.php:378
+msgid "No changes planned."
+msgstr ""
+
+#: includes/Admin.php:382
+msgid "Date"
+msgstr ""
+
+#: includes/Admin.php:386
+msgid "Cancel the usual service at this date and time"
+msgstr ""
+
+#: includes/Admin.php:392
+msgid "5. Display"
+msgstr ""
+
+#: includes/Admin.php:394
+msgid "Show a small credit link under the schedule (off by default)"
+msgstr ""
+
+#: includes/Admin.php:397
+msgid "Also show the old style (Julian) date in brackets"
+msgstr ""
+
+#: includes/Admin.php:401
+msgid "Save the schedule"
+msgstr ""
+
+#: includes/Admin.php:406
+msgid "Show it on your website"
+msgstr ""
+
+#: includes/Admin.php:407
+msgid "In the block editor, add one of these blocks:"
+msgstr ""
+
+#: includes/Admin.php:409
+msgid "next days, month calendar, printable list, next service or the usual week."
+msgstr ""
+
+#: includes/Admin.php:410
+msgid "Feast countdown"
+msgstr ""
+
+#: includes/Admin.php:410
+msgid "days left until the next feast, Pascha or your patron feast."
+msgstr ""
+
+#: includes/Admin.php:411 includes/Render.php:172 includes/Render.php:349 includes/Render.php:476
+msgid "Today"
+msgstr ""
+
+#: includes/Admin.php:411
+msgid "the date, the feast, the fast and the next service."
+msgstr ""
+
+#: includes/Admin.php:413
+msgid "With a classic theme, use the shortcodes:"
+msgstr ""
+
+#: includes/Admin.php:417
+msgid "Want a complete parish website?"
+msgstr ""
+
+#: includes/Admin.php:418
+msgid "See the Candela parish template"
+msgstr ""
+
+#: includes/Admin.php:443
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:38
+msgid "Circumcision of the Lord; Saint Basil the Great"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:39
+msgid "Theophany (Baptism of the Lord)"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:40
+msgid "Synaxis of Saint John the Baptist"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:41
+msgid "The Three Holy Hierarchs"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:42
+msgid "Meeting of the Lord"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:43
+msgid "Annunciation"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:44
+msgid "Saint George the Great Martyr"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:45
+msgid "Saints Constantine and Helen"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:46
+msgid "Nativity of Saint John the Baptist"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:47
+msgid "Holy Apostles Peter and Paul"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:48
+msgid "Holy Prophet Elijah"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:49
+msgid "Transfiguration of the Lord"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:50
+msgid "Dormition of the Mother of God"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:51
+msgid "Beheading of Saint John the Baptist"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:52
+msgid "Nativity of the Mother of God"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:53
+msgid "Exaltation of the Holy Cross"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:54
+msgid "Saint Paraskeva"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:55
+msgid "Saint Demetrius the Myrrh-streamer"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:56
+msgid "Holy Archangels Michael and Gabriel"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:57
+msgid "Entry of the Mother of God into the Temple"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:58
+msgid "Holy Apostle Andrew"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:59
+msgid "Saint Nicholas"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:60
+msgid "Nativity of the Lord (Christmas)"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:61
+msgid "Synaxis of the Mother of God"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:62
+msgid "Holy Archdeacon Stephen"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:63
+msgid "Entry of the Lord into Jerusalem (Palm Sunday)"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:64
+msgid "Resurrection of the Lord (Pascha)"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:65
+msgid "Life-giving Spring"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:66
+msgid "Ascension of the Lord"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:67
+msgid "Pentecost"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:68
+msgid "Holy Trinity"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:79
+msgid "Great Lent"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:80
+msgid "Holy Week"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:81
+msgid "Bright Week"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:82
+msgid "Fast of the Holy Apostles"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:83
+msgid "Dormition Fast"
+msgstr ""
+
+#: includes/Calendar/FeastNames.php:84
+msgid "Nativity Fast"
+msgstr ""
+
+#: includes/Plugin.php:155 blocks/countdown/index.js:19 blocks/schedule/index.js:61 blocks/today/index.js:19
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: the same day in the Julian (old style) calendar, e.g. "17 November".
+#, php-format
+#: includes/Render.php:73
+msgid "(%s old style)"
+msgstr ""
+
+#: includes/Render.php:96
+msgid "Schedule made with Candela Parohiei"
+msgstr ""
+
+#: includes/Render.php:144 includes/Render.php:175
+msgid "The schedule will be announced soon."
+msgstr ""
+
+#: includes/Render.php:170
+msgid "Next service"
+msgstr ""
+
+#: includes/Render.php:182
+msgid "On Sundays"
+msgstr ""
+
+#: includes/Render.php:183
+msgid "On Mondays"
+msgstr ""
+
+#: includes/Render.php:184
+msgid "On Tuesdays"
+msgstr ""
+
+#: includes/Render.php:185
+msgid "On Wednesdays"
+msgstr ""
+
+#: includes/Render.php:186
+msgid "On Thursdays"
+msgstr ""
+
+#: includes/Render.php:187
+msgid "On Fridays"
+msgstr ""
+
+#: includes/Render.php:188
+msgid "On Saturdays"
+msgstr ""
+
+#. translators: %s: list of weeks of the month, e.g. "1, 3".
+#, php-format
+#: includes/Render.php:201
+msgid "(weeks %s of the month)"
+msgstr ""
+
+#: includes/Render.php:233
+msgid "patron feast"
+msgstr ""
+
+#: includes/Render.php:265
+msgid "Previous month"
+msgstr ""
+
+#: includes/Render.php:269
+msgid "Next month"
+msgstr ""
+
+#: includes/Render.php:272
+msgid "Mon"
+msgstr ""
+
+#: includes/Render.php:272
+msgid "Tue"
+msgstr ""
+
+#: includes/Render.php:272
+msgid "Wed"
+msgstr ""
+
+#: includes/Render.php:272
+msgid "Thu"
+msgstr ""
+
+#: includes/Render.php:272
+msgid "Fri"
+msgstr ""
+
+#: includes/Render.php:272
+msgid "Sat"
+msgstr ""
+
+#: includes/Render.php:272
+msgid "Sun"
+msgstr ""
+
+#: includes/Render.php:312
+msgid "Print the schedule"
+msgstr ""
+
+#. translators: %s: feast name (HTML).
+#, php-format
+#: includes/Render.php:402
+msgid "Today we celebrate %s"
+msgstr ""
+
+#. translators: %s: feast name (HTML).
+#, php-format
+#: includes/Render.php:405
+msgid "Tomorrow we celebrate %s"
+msgstr ""
+
+#. translators: 1: number of days (HTML), 2: feast name (HTML).
+#, php-format
+#: includes/Render.php:409
+msgid "%1$s day until %2$s"
+msgid_plural "%1$s days until %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Render.php:452
+msgid "Fast day"
+msgstr ""
+
+#: includes/Render.php:454
+msgid "Fast-free week"
+msgstr ""
+
+#: includes/Render.php:473
+msgid "Tomorrow"
+msgstr ""
+
+#. translators: %s: today's date, e.g. "29 November".
+#, php-format
+#: includes/Render.php:478
+msgid "Today · %s"
+msgstr ""
+
+#. translators: %s: name of the church's patron saint or feast.
+#, php-format
+#: includes/Settings.php:221
+msgid "Patron feast: %s"
+msgstr ""
+
+#: includes/Settings.php:222
+msgid "Patron feast of our church"
+msgstr ""
+
+#: includes/Settings.php:301
+msgid "Divine Liturgy"
+msgstr ""
+
+#: blocks/countdown/index.js:21
+msgid "Count down to"
+msgstr ""
+
+#: blocks/countdown/index.js:24
+msgid "The next feast"
+msgstr ""
+
+#: blocks/countdown/index.js:25
+msgid "The next great feast"
+msgstr ""
+
+#: blocks/countdown/index.js:26
+msgid "Pascha"
+msgstr ""
+
+#: blocks/countdown/index.js:27
+msgid "The patron feast"
+msgstr ""
+
+#: blocks/countdown/index.js:34
+msgid "Link (optional)"
+msgstr ""
+
+#: blocks/schedule/index.js:14
+msgid "View"
+msgstr ""
+
+#: blocks/schedule/index.js:17
+msgid "Next days (cards)"
+msgstr ""
+
+#: blocks/schedule/index.js:18
+msgid "Next days (list by day)"
+msgstr ""
+
+#: blocks/schedule/index.js:19
+msgid "Month calendar"
+msgstr ""
+
+#: blocks/schedule/index.js:20
+msgid "Printable list"
+msgstr ""
+
+#: blocks/schedule/index.js:21
+msgid "Next service (one line)"
+msgstr ""
+
+#: blocks/schedule/index.js:22
+msgid "Usual week (summary)"
+msgstr ""
+
+#: blocks/schedule/index.js:33
+msgid "Days shown"
+msgstr ""
+
+#: blocks/schedule/index.js:47
+msgid "Up to the patron feast (7 to 14 days)"
+msgstr ""
+
+#: blocks/today/index.js:21
+msgid "Show the fast"
+msgstr ""
+
+#: blocks/today/index.js:28
+msgid "Show the next service"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block title"
+msgid "Feast countdown"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block description"
+msgid "How many days are left until the next feast, Pascha or the patron feast (Orthodox calendar, computed on the server)."
+msgstr ""
+
+#: blocks/countdown/block.json blocks/today/block.json
+msgctxt "block keyword"
+msgid "feast"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "praznic"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "pascha"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "countdown"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "paste"
+msgstr ""
+
+#: blocks/schedule/block.json
+msgctxt "block title"
+msgid "Service schedule"
+msgstr ""
+
+#: blocks/schedule/block.json
+msgctxt "block description"
+msgid "The services of the coming days: usual week, fasts and periods, changes and feast-day Liturgies."
+msgstr ""
+
+#: blocks/schedule/block.json
+msgctxt "block keyword"
+msgid "program"
+msgstr ""
+
+#: blocks/schedule/block.json
+msgctxt "block keyword"
+msgid "slujbe"
+msgstr ""
+
+#: blocks/schedule/block.json
+msgctxt "block keyword"
+msgid "services"
+msgstr ""
+
+#: blocks/schedule/block.json
+msgctxt "block keyword"
+msgid "schedule"
+msgstr ""
+
+#: blocks/schedule/block.json
+msgctxt "block keyword"
+msgid "liturgy"
+msgstr ""
+
+#: blocks/today/block.json
+msgctxt "block title"
+msgid "Today"
+msgstr ""
+
+#: blocks/today/block.json
+msgctxt "block description"
+msgid "Today's card: the date, the feast of the day (or the next feast), the fast and the next service."
+msgstr ""
+
+#: blocks/today/block.json
+msgctxt "block keyword"
+msgid "astazi"
+msgstr ""
+
+#: blocks/today/block.json
+msgctxt "block keyword"
+msgid "today"
+msgstr ""
+
+#: blocks/today/block.json
+msgctxt "block keyword"
+msgid "post"
+msgstr ""
+
+#: blocks/today/block.json
+msgctxt "block keyword"
+msgid "fast"
+msgstr ""

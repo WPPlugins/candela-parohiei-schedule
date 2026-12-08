@@ -1,0 +1,53 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "candela-parohiei-schedule/schedule",
+	"version": "1.0.0",
+	"title": "Service schedule",
+	"category": "widgets",
+	"icon": "clock",
+	"description": "The services of the coming days: usual week, fasts and periods, changes and feast-day Liturgies.",
+	"keywords": [
+		"program",
+		"slujbe",
+		"services",
+		"schedule",
+		"liturgy"
+	],
+	"textdomain": "candela-parohiei-schedule",
+	"attributes": {
+		"view": {
+			"type": "string",
+			"enum": [
+				"days",
+				"month",
+				"list",
+				"days-list",
+				"next",
+				"week"
+			],
+			"default": "days"
+		},
+		"days": {
+			"type": "integer",
+			"default": 7
+		},
+		"untilPatron": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide"
+		],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "candela-parohiei-schedule-public",
+	"render": "file:./render.php"
+}

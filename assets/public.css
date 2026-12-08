@@ -1,0 +1,546 @@
+/*
+ * Candela Parohiei - Orthodox Service Schedule: front-end styles.
+ * Colours are custom properties: a theme can override them on .pso (e.g. .pso { --pso-accent: #1d4e89; }).
+ */
+.pso {
+	--pso-accent: #8e0e22;
+	--pso-primary: #2c4a6e;
+	--pso-gold: #7d560d;
+	--pso-line: #e3dccd;
+	--pso-muted: #5d564c;
+	--pso-surface: #fffdf8;
+	--pso-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+	box-sizing: border-box;
+}
+
+.pso *,
+.pso *::before,
+.pso *::after {
+	box-sizing: inherit;
+}
+
+.pso p {
+	margin: 0;
+}
+
+/* Cards for the next days. */
+.pso-days {
+	display: grid;
+	gap: 0.9rem;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.pso-day {
+	background: var(--pso-surface);
+	border: 1px solid var(--pso-line);
+	border-radius: 14px;
+	padding: 0.9rem 1.1rem 1rem;
+}
+
+.pso-day--today {
+	border: 2px solid var(--pso-accent);
+}
+
+.pso-day__date {
+	margin: 0 0 0.4rem !important;
+	font-family: var(--pso-serif);
+	font-size: 1.1em;
+	font-weight: 600;
+	color: var(--pso-primary);
+}
+
+.pso-day__badge {
+	display: inline-block;
+	margin-right: 0.3rem;
+	padding: 0 0.6rem;
+	border-radius: 999px;
+	background: var(--pso-accent);
+	color: #fff;
+	font-family: system-ui, sans-serif;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	vertical-align: 0.15em;
+}
+
+.pso-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pso-item {
+	display: flex;
+	gap: 0.7rem;
+	padding: 0.25rem 0;
+	line-height: 1.35;
+}
+
+.pso-time {
+	flex: none;
+	min-width: 3.2em;
+	font-family: var(--pso-serif);
+	font-weight: 600;
+	font-size: 1.05em;
+	color: var(--pso-accent);
+}
+
+.pso-note,
+.pso-place {
+	display: block;
+	font-size: 0.85em;
+	font-style: italic;
+	color: var(--pso-muted);
+}
+
+.pso-period {
+	display: inline-block;
+	margin: 0 0 0.4rem !important;
+	padding: 0 0.6rem;
+	border-radius: 999px;
+	background: rgba(125, 86, 13, 0.12);
+	color: var(--pso-gold);
+	font-family: system-ui, sans-serif;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.03em;
+}
+
+.pso-item--activity .pso-name {
+	font-style: italic;
+}
+
+.pso-item--activity .pso-time {
+	color: var(--pso-gold);
+}
+
+.pso-empty {
+	color: var(--pso-muted);
+	font-style: italic;
+}
+
+/* Month calendar. */
+.pso-month__head {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1.2rem;
+	margin-bottom: 0.8rem;
+}
+
+.pso-month__title {
+	margin: 0;
+	min-width: 12ch;
+	font-family: var(--pso-serif);
+	text-align: center;
+	color: var(--pso-primary);
+}
+
+.pso-month__nav {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 1.5px solid var(--pso-line);
+	color: var(--pso-primary);
+	font-size: 1.3rem;
+	text-decoration: none;
+}
+
+.pso-month__grid {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	gap: 6px;
+}
+
+.pso-month__dow {
+	text-align: center;
+	font-family: system-ui, sans-serif;
+	font-weight: 700;
+	font-size: 0.78rem;
+	color: var(--pso-gold);
+	text-transform: uppercase;
+}
+
+.pso-month__cell {
+	min-height: 110px;
+	padding: 0.4rem 0.5rem;
+	background: var(--pso-surface);
+	border: 1px solid var(--pso-line);
+	border-radius: 10px;
+	font-size: 0.85rem;
+	line-height: 1.3;
+}
+
+.pso-month__cell--blank {
+	background: transparent;
+	border-color: transparent;
+}
+
+.pso-month__cell--free {
+	opacity: 0.75;
+}
+
+.pso-month__cell--past {
+	opacity: 0.55;
+}
+
+.pso-month__cell--today {
+	border: 2px solid var(--pso-accent);
+}
+
+.pso-month__date {
+	margin: 0 0 0.2rem !important;
+}
+
+.pso-month__nr {
+	font-weight: 700;
+	color: var(--pso-primary);
+}
+
+.pso-month__nr--great {
+	color: var(--pso-accent);
+}
+
+.pso-month__jul {
+	margin-left: 0.3em;
+	font-size: 0.7rem;
+	opacity: 0.7;
+}
+
+.pso-month__jul::before {
+	content: "/ ";
+}
+
+.pso-month__feast {
+	margin: 0 0 0.25rem !important;
+	font-size: 0.78rem;
+	font-style: italic;
+	color: var(--pso-accent);
+}
+
+.pso-month__long {
+	display: none;
+}
+
+.pso-month__cell .pso-item {
+	gap: 0.35rem;
+	padding: 0.1rem 0;
+}
+
+.pso-month__cell .pso-time {
+	min-width: auto;
+	font-size: 0.9em;
+}
+
+.pso-month__cell .pso-period {
+	font-size: 0.62rem;
+	padding: 0 0.4rem;
+	margin-bottom: 0.2rem !important;
+}
+
+/* On phones the month becomes a list of the days with services. */
+@media (max-width: 760px) {
+	.pso-month__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.pso-month__dow,
+	.pso-month__cell--blank,
+	.pso-month__cell--free,
+	.pso-month__cell--past {
+		display: none;
+	}
+
+	.pso-month__cell {
+		min-height: 0;
+		font-size: 1rem;
+		padding: 0.7rem 0.9rem;
+	}
+
+	.pso-month__nr,
+	.pso-month__jul {
+		display: none;
+	}
+
+	.pso-month__long {
+		display: inline;
+		font-weight: 600;
+		color: var(--pso-primary);
+	}
+}
+
+/* Printable list (for the church notice board). */
+.pso-print-list__button {
+	margin: 0 0 0.6rem !important;
+	text-align: right;
+}
+
+.pso-table {
+	width: 100%;
+	border-collapse: collapse;
+	background: var(--pso-surface);
+}
+
+.pso-table th,
+.pso-table td {
+	padding: 0.45rem 0.7rem;
+	border-bottom: 1px solid var(--pso-line);
+	text-align: left;
+	vertical-align: top;
+}
+
+.pso-table th {
+	width: 34%;
+	font-family: var(--pso-serif);
+	font-weight: 600;
+	color: var(--pso-primary);
+}
+
+.pso-table th .pso-period {
+	display: table;
+	margin-top: 0.2rem !important;
+}
+
+.pso-table .pso-time {
+	width: 4.5em;
+}
+
+@media print {
+	body * {
+		visibility: hidden;
+	}
+
+	.pso-print-list,
+	.pso-print-list * {
+		visibility: visible;
+	}
+
+	.pso-print-list {
+		position: absolute;
+		left: 0;
+		top: 0;
+		width: 100%;
+	}
+
+	.pso-print-list__button,
+	.pso-credit {
+		display: none;
+	}
+
+	.pso-table {
+		font-size: 11pt;
+	}
+
+	.pso-period {
+		border: 1px solid #999;
+	}
+}
+
+/* List by day: day and date on the left, services on the right; the patron feast marked. */
+.pso-dl {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pso-dl__day {
+	display: grid;
+	grid-template-columns: minmax(120px, 0.9fr) 1.6fr;
+	gap: 1rem;
+	padding: 1.1rem 0;
+	border-bottom: 1px solid var(--pso-line);
+}
+
+.pso-dl__day:first-child {
+	border-top: 1px solid var(--pso-line);
+}
+
+.pso-dl__date {
+	font-family: var(--pso-serif);
+	font-size: 1.15rem;
+	line-height: 1.3;
+	color: var(--pso-primary);
+}
+
+.pso-dl__date small {
+	display: block;
+	font-family: system-ui, sans-serif;
+	font-size: 0.78rem;
+	letter-spacing: 0.04em;
+	color: var(--pso-muted);
+}
+
+.pso-dl__patron {
+	font-style: italic;
+	color: var(--pso-gold);
+}
+
+.pso-dl__services {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pso-dl__services > li {
+	display: grid;
+	grid-template-columns: 3.3em 1fr;
+	column-gap: 0.5rem;
+	align-items: baseline;
+	line-height: 1.45;
+}
+
+.pso-dl__services > li > :not(b) {
+	grid-column: 2;
+}
+
+.pso-dl__services b {
+	font-family: var(--pso-serif);
+	font-weight: 600;
+	font-size: 1.1rem;
+	color: var(--pso-accent);
+}
+
+.pso-dl__services .pso-item--activity {
+	font-style: italic;
+}
+
+.pso-dl__services .pso-item--activity b {
+	font-style: normal;
+	color: var(--pso-gold);
+}
+
+.pso-dl__note {
+	display: block;
+	font-size: 0.85em;
+	font-style: italic;
+	color: var(--pso-muted);
+}
+
+.pso-dl__day--patron {
+	padding-left: 0.8rem;
+	border-radius: 12px;
+	background: linear-gradient(90deg, rgba(142, 14, 34, 0.07), transparent);
+	box-shadow: inset 3px 0 0 var(--pso-accent);
+}
+
+@media (max-width: 560px) {
+	.pso-dl__day {
+		grid-template-columns: 1fr;
+		gap: 0.3rem;
+	}
+}
+
+/* Next service, one line. */
+.pso-next__label {
+	margin-right: 0.4rem;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--pso-accent);
+}
+
+/* Usual week summary. */
+.pso-week p {
+	margin: 0 0 0.2rem;
+}
+
+.pso-week__day {
+	font-weight: 600;
+}
+
+/* Countdown. */
+.pso-countdown__text {
+	text-align: center;
+	line-height: 1.4;
+}
+
+.pso-countdown__days {
+	font-family: var(--pso-serif);
+	font-size: 1.7em;
+	font-weight: 600;
+	color: var(--pso-accent);
+}
+
+.pso-countdown__link {
+	color: inherit;
+	text-decoration: none;
+}
+
+.pso-countdown__link:hover .pso-countdown__text,
+.pso-countdown__link:focus-visible .pso-countdown__text {
+	text-decoration: underline;
+}
+
+/* Today card. */
+.pso-today {
+	padding: 1.2rem 1.3rem;
+	border: 1px solid var(--pso-line);
+	border-top: 3px solid var(--pso-accent);
+	border-radius: 18px;
+	background: var(--pso-surface);
+}
+
+.pso-today__label {
+	font-size: 0.78rem;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--pso-accent);
+}
+
+.pso-today__title {
+	margin: 0.35rem 0 0.2rem !important;
+	font-family: var(--pso-serif);
+	font-size: 1.35rem;
+	line-height: 1.2;
+	color: var(--pso-primary);
+}
+
+.pso-today__title strong {
+	font-weight: 600;
+}
+
+.pso-today__fast {
+	font-size: 0.9rem;
+	color: var(--pso-muted);
+}
+
+.pso-today__next {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.2rem 0.6rem;
+	margin-top: 0.9rem !important;
+	padding-top: 0.8rem;
+	border-top: 1px solid var(--pso-line);
+}
+
+.pso-today__next b {
+	font-family: var(--pso-serif);
+	font-weight: 400;
+	font-size: 2rem;
+	line-height: 1;
+	color: var(--pso-primary);
+}
+
+.pso-today__when {
+	flex-basis: 100%;
+	font-size: 0.8rem;
+	color: var(--pso-muted);
+}
+
+/* Opt-in credit line. */
+.pso-credit {
+	margin: 0.5rem 0 0;
+	font-size: 0.75rem;
+	text-align: right;
+	opacity: 0.75;
+}

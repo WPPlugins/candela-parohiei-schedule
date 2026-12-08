@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "candela-parohiei-schedule/today",
+	"version": "1.0.0",
+	"title": "Today",
+	"category": "widgets",
+	"icon": "calendar",
+	"description": "Today's card: the date, the feast of the day (or the next feast), the fast and the next service.",
+	"keywords": [
+		"astazi",
+		"today",
+		"post",
+		"fast",
+		"feast"
+	],
+	"textdomain": "candela-parohiei-schedule",
+	"attributes": {
+		"showFast": {
+			"type": "boolean",
+			"default": true
+		},
+		"showNext": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "candela-parohiei-schedule-public",
+	"render": "file:./render.php"
+}
